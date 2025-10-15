@@ -1,0 +1,16 @@
+{
+  "name": "file://host:server1/etc/hosts",
+  "type": "file",
+  "location": {
+    "protocol": "nfs",
+    "server": "server1.example",
+    "path": "/exports/etc/hosts"
+  },
+  "metadata": {
+    "owner": "root",
+    "perm": "0644",
+    "last_modified": "2025-10-15T18:00:00Z"
+  },
+  "acl": ["u:alex:rwx", "g:admins:rw"],
+  "ttl": 300
+}
